@@ -1,10 +1,8 @@
 # Hi, I'm Sashanka Rathnayaka
 
-Full-Stack Software Engineer and Computer Science undergraduate focused on web application development, distributed systems, and human-computer interaction.
+Full-Stack Software Engineer and Computer Science undergraduate focused on web application development, distributed systems, and human-computer interaction
 
 ### About Me
-- **Current Work:** Building web applications and working on CGO
-- **Currently Exploring:** Vue.js and modern frontend architectures
 - **Work Account:** [github.com/IT23231528chamudi](https://github.com/IT23231528chamudi)
 - **Portfolio:** [sashankar.sashankar.vercel.app](https://sashankar.sashankar.vercel.app)
 
