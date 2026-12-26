@@ -1,4 +1,4 @@
-# Hi, I'm Sashanka Rathnayaka
+# Sashanka Rathnayaka
 
 Full-Stack Software Engineer and Computer Science undergraduate focused on web application development, distributed systems, and human-computer interaction
 
